@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Rinchen Om 👋</h1>
-<p align="center"><strong>Curious mind. Thoughtful systems.</strong><br>Final-year Information Technology engineering student from Bhutan</p>
+<p align="center"><strong>Velocity matters, but direction matters more</strong><br>Final-year Information Technology engineering student from Bhutan</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/rinchen-om-29434031b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/Rinchey72"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -10,7 +10,7 @@
 
 ## About me
 
-I’m a final-year Information Technology engineering student at the College of Science and Technology in Bhutan. I come from Metakha, a small village in Chhukha Dzongkhag, and my curiosity reaches from the technology around me to the systems shaping our future. I’m especially interested in artificial intelligence, machine learning, AI agents, agentic AI, DevOps, and automation, and I enjoy learning how intelligent systems can solve real-world problems and make everyday work more efficient. I also explore programming, information security, computer networking, system administration, and the Internet of Things because I see these areas as connected parts of technology. Outside of my technical interests, I enjoy sharing little knowledge i know and guiding the younger learners, listening to music from different cultures, hiking, and going on pilgrimages. I hope to keep learning, stay open to unfamiliar ideas, and contribute to building useful and thoughtful technology.
+I’m a final-year Information Technology engineering student at the College of Science and Technology, Royal University of Bhutan. I’m interested in artificial intelligence, machine learning, AI agents, agentic AI, DevOps, and automation, and I enjoy learning how intelligent systems can solve real-world problems and make everyday work more efficient. I also explore programming, information security, computer networking, system administration, and the Internet of Things because I see these areas as connected parts of technology. Outside of my technical interests, I enjoy sharing little knowledge i know and guiding the younger learners, listening to music from different cultures, hiking, and going on pilgrimages. I hope to keep learning, stay open to unfamiliar ideas, and contribute to building useful and thoughtful technology.
 
 ## Tech stack
 
